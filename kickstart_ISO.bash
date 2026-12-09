@@ -128,7 +128,7 @@ search --no-floppy --set=root -l 'RHEL-8-4-0-BaseOS-x86_64'
 
 ### BEGIN /etc/grub.d/10_linux ###
 menuentry 'Install $volid' --class fedora --class gnu-linux --class gnu --class os {
-	linuxefi /images/pxeboot/vmlinuz inst.stage2=hd:LABEL=$volid inst.ks=cdrom:/$(basename $kscfg)
+	linuxefi /images/pxeboot/vmlinuz inst.stage2=hd:LABEL=$volid inst.ks=cdrom:/$(basename $kscfg) ro fips=1
         initrdefi /images/pxeboot/initrd.img
 }
 
