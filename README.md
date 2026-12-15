@@ -1,1 +1,1 @@
-# kickstart_config
+This repo is for creating kickstart configs to make linux servers DISA STIG compliant
